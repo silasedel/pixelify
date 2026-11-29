@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Pixelify</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
 <style>
   :root { --bg:#0e0e14; --panel:#181822; --text:#e8e8f0; --muted:#8a8aa0; --accent:#ff4fa3; --accent2:#7b5cff; }
   * { box-sizing:border-box; }
@@ -22,13 +24,13 @@
   .main { display:flex; flex-direction:column; gap:18px; width:min(720px,92vw,calc(100vh - 200px)); }
   #stage { width:100% !important; height:auto !important; aspect-ratio:1; }
   #warp { width:100%; padding:16px 0; position:relative; overflow:hidden; cursor:pointer;
-          font:700 22px/1 "Courier New",ui-monospace,monospace; letter-spacing:4px; text-transform:uppercase;
-          color:#111; background:#efeae0; border:3px solid #111; border-radius:4px;
+          font:700 24px/1 "Space Grotesk",system-ui,sans-serif; letter-spacing:3px; text-transform:uppercase;
+          color:#111; background:#efeae0; border:3px solid #111; border-radius:14px;
           box-shadow:5px 5px 0 #111; transition:transform .06s, box-shadow .06s; }
   #warp:hover:not(:disabled) { background:#fff; }
   #warp:active:not(:disabled) { transform:translate(5px,5px); box-shadow:0 0 0 #111; }
   #warp:disabled { cursor:default; transform:translate(3px,3px); box-shadow:2px 2px 0 #111; }
-  #warp .fill { position:absolute; inset:0; width:0; background:#f5c518; transition:width .15s; }
+  #warp .fill { position:absolute; inset:0; width:0; background:#3ddc84; transition:width .15s; }
   #warp .txt { position:relative; }
 </style>
 </head>
